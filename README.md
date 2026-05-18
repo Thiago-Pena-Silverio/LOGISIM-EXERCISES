@@ -1,2 +1,55 @@
 # LOGISIM-EXERCISES
 Digital logic circuit exercises built with Logisim — university assignments
+
+---
+
+**Name of the repository:** Logisim Exercises
+
+> ⚠️ **Note:** This project was developed for academic purposes and the content (labels and signal names) is written in **Portuguese**.
+
+🎓 **Context:**
+
+A collection of digital logic circuit exercises developed during the Computer Architecture / Digital Systems module, built using Logisim. The circuits range from basic logic gates to hierarchical multi-bit adders.
+
+📄 **Files:**
+
+**MUX.circ:** Multiplexer circuit with inputs A and B, combining logic operations (AND, OR, XOR) and arithmetic components (Adder, Subtractor)
+
+**SOMADOR 1 BIT.circ:** Full 1-bit adder with inputs A, B and VEM UM (carry-in), and outputs SOMA (sum) and VAI UM (carry-out) — built from scratch using NOT, AND and OR gates
+
+**SOMADOR 3 BITS.circ:** 3-bit adder built hierarchically by reusing the SOMADOR 1BIT as a sub-circuit three times in cascade
+
+**PREDIO LOGISIM.circ:** Signal level control circuit with inputs x, y, z and outputs FRACO (weak), MÉDIO (medium), ALTO (high) and DESLIGADO (off)
+
+🛠️ **Tech Stack:**
+
+- Logisim 2.7.1
+- Digital logic gates (NOT, AND, OR, XOR)
+- Arithmetic components (Adder, Subtractor)
+- Hierarchical sub-circuit design
+
+🎖️ **Features:**
+
+- 1-bit full adder built from logic gates 🔢
+
+- 3-bit adder using hierarchical sub-circuits 🔗
+
+- Multiplexer with arithmetic operations ↗
+
+- Signal level controller with multiple outputs 💡
+
+---
+
+🖥️ **How to Run**
+
+**Requirements:**
+
+- [Logisim Evolution](https://github.com/logisim-evolution/logisim-evolution) (recommended) or [Logisim 2.7.1](http://www.cburch.com/logisim/)
+
+**Instructions:** 💾
+
+1. Download: Click on Code → Download ZIP
+2. Extract: Unzip the file LOGISIM-EXERCISES-main.zip
+3. Open Logisim
+4. Go to File → Open and select the desired `.circ` file
+5. The circuit will load and can be simulated immediately
