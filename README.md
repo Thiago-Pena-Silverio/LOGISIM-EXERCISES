@@ -13,13 +13,13 @@ A collection of digital logic circuit exercises developed during the Computer Ar
 
 📄 **Files:**
 
-**MUX.circ:** Multiplexer circuit with inputs A and B, combining logic operations (AND, OR, XOR) and arithmetic components (Adder, Subtractor)
+**mux.circ:** Multiplexer circuit with inputs A and B, combining logic operations (AND, OR, XOR) and arithmetic components (Adder, Subtractor)
 
-**SOMADOR 1 BIT.circ:** Full 1-bit adder with inputs A, B and VEM UM (carry-in), and outputs SOMA (sum) and VAI UM (carry-out) — built from scratch using NOT, AND and OR gates
+**full-adder-1bit.circ:** Full 1-bit adder with inputs A, B and VEM UM (carry-in), and outputs SOMA (sum) and VAI UM (carry-out) — built from scratch using NOT, AND and OR gates
 
-**SOMADOR 3 BITS.circ:** 3-bit adder built hierarchically by reusing the SOMADOR 1BIT as a sub-circuit three times in cascade
+**full-adder-3bit.circ:** 3-bit adder built hierarchically by reusing the full-adder-1bit as a sub-circuit three times in cascade
 
-**PREDIO LOGISIM.circ:** Signal level control circuit with inputs x, y, z and outputs FRACO (weak), MÉDIO (medium), ALTO (high) and DESLIGADO (off)
+**signal-level-controller.circ:** Signal level control circuit with inputs x, y, z and outputs FRACO (weak), MÉDIO (medium), ALTO (high) and DESLIGADO (off)
 
 🛠️ **Tech Stack:**
 
