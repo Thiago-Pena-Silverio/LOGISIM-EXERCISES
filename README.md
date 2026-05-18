@@ -1,11 +1,12 @@
 # LOGISIM-EXERCISES
+
 Digital logic circuit exercises built with Logisim — university assignments
+
+> ⚠️ **Note:** This project was developed for academic purposes and the content (labels and signal names) is written in **Portuguese**.
 
 ---
 
 **Name of the repository:** Logisim Exercises
-
-> ⚠️ **Note:** This project was developed for academic purposes and the content (labels and signal names) is written in **Portuguese**.
 
 🎓 **Context:**
 
