@@ -1,4 +1,4 @@
-# LOGISIM-EXERCISES
+# Digital Logic Exercises in Logisim
 
 Digital logic circuit exercises built with Logisim — university assignments
 
@@ -6,30 +6,28 @@ Digital logic circuit exercises built with Logisim — university assignments
 
 ---
 
-**Name of the repository:** Logisim Exercises
-
-🎓 **Context:**
+## 🎓 Context
 
 A collection of digital logic circuit exercises developed during the Computer Architecture / Digital Systems module, built using Logisim. The circuits range from basic logic gates to hierarchical multi-bit adders.
 
-📄 **Files:**
+## 📄 Files
 
-**mux.circ:** Multiplexer circuit with inputs A and B, combining logic operations (AND, OR, XOR) and arithmetic components (Adder, Subtractor)
+**[mux.circ](mux.circ):** Multiplexer circuit with inputs A and B, combining logic operations (AND, OR, XOR) and arithmetic components (Adder, Subtractor)
 
-**full-adder-1bit.circ:** Full 1-bit adder with inputs A, B and VEM UM (carry-in), and outputs SOMA (sum) and VAI UM (carry-out) — built from scratch using NOT, AND and OR gates
+**[full-adder-1bit.circ](full-adder-1bit.circ):** Full 1-bit adder with inputs A, B and VEM UM (carry-in), and outputs SOMA (sum) and VAI UM (carry-out) — built from scratch using NOT, AND and OR gates
 
-**full-adder-3bit.circ:** 3-bit adder built hierarchically by reusing the full-adder-1bit as a sub-circuit three times in a carry chain
+**[full-adder-3bit.circ](full-adder-3bit.circ):** 3-bit adder built hierarchically by reusing the full-adder-1bit as a sub-circuit three times in a carry chain
 
-**signal-level-controller.circ:** Signal level control circuit with inputs x, y, z and outputs FRACO (weak), MÉDIO (medium), ALTO (high) and DESLIGADO (off)
+**[signal-level-controller.circ](signal-level-controller.circ):** Signal level control circuit with inputs x, y, z and outputs FRACO (weak), MÉDIO (medium), ALTO (high) and DESLIGADO (off)
 
-🛠️ **Tech Stack:**
+## 🛠️ Tech Stack
 
 - Logisim 2.7.1
 - Digital logic gates (NOT, AND, OR, XOR)
 - Arithmetic components (Adder, Subtractor)
 - Hierarchical sub-circuit design
 
-🎖️ **Features:**
+## 🎖️ Features
 
 - 1-bit full adder built from logic gates 🔢
 
@@ -41,7 +39,7 @@ A collection of digital logic circuit exercises developed during the Computer Ar
 
 ---
 
-🖥️ **How to Run**
+## 🖥️ How to Run
 
 **Requirements:**
 
